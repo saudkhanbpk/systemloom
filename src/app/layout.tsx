@@ -9,8 +9,6 @@ import * as Sentry from "@sentry/react";
 import {Poppins} from "next/font/google"
 import { usePathname } from "next/navigation";
 
-
-
 const poppins = Poppins({
 weight : "300",
 subsets : ['latin'],
