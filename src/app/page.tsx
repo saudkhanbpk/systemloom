@@ -18,7 +18,7 @@ import FaqSection from "@/components/services/FaqSection";
 export const metadata = {
   title: "Software Development and Digital Marketing Agency | systemloom",
   description:
-    "With TechCreator, you can get the marketing and development solutions you need to grow your company. Competitor's market, now at your fingertips.",
+    "With SystemLoom, you can get the marketing and development solutions you need to grow your company. Competitor's market, now at your fingertips.",
   alternates: {
     canonical: "https://www.techcreator.co/",
   },
@@ -79,7 +79,7 @@ export default function Page() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Corporation",
-            name: "TechCreator",
+            name: "SystemLoom",
             alternateName: "Techcreator",
             url: "https://www.techcreator.co/",
             logo: "https://media.licdn.com/dms/image/v2/C4D0BAQGDwMkGwI7z3w/company-logo_200_200/company-logo_200_200/0/1676023222184?e=2147483647&v=beta&t=AeynEpG8fBAhql0cEiTw6hJJFz8t-ypAxsbx5e4KoNw",

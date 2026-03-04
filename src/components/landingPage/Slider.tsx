@@ -23,8 +23,18 @@ const Slider: React.FC<{ slides: any[] }> = ({ slides }) => {
   const slidesContent = useMemo(() => {
     return slides.map((slide, index) => (
       <div key={index} className="relative h-screen">
+
+        <Image
+          src={slide.imageSrc}
+          alt={slide.alt || "Slide Thumbnail"}
+          fill
+          priority={index === 0} 
+          sizes="(max-width: 600px) 100vw, (max-width: 1200px) 75vw, 50vw" 
+          quality={75} 
+          className="object-cover"
+        />
        
-        {isMobile ? (
+        {/* {isMobile ? (
           <Image
           src={slide.imageSrc}
           alt={slide.alt || "Slide Thumbnail"}
@@ -46,7 +56,7 @@ const Slider: React.FC<{ slides: any[] }> = ({ slides }) => {
           >
             <source src={slide.videoSrc} type="video/webm" />
           </video>
-        )}
+        )} */}
 
        
          <div className="absolute inset-0 bg-black/80" />  
@@ -55,10 +65,10 @@ const Slider: React.FC<{ slides: any[] }> = ({ slides }) => {
         <div className="absolute inset-0 flex flex-col items-center justify-center text-white p-6"
         > 
          <h2  className="text-2xl md:text-4xl lg:text-6xl font-bold text-center max-w-4xl leading-[1.5]">
-  {slide.heading.split(slide.highlight).map((part: string, i: number) => 
-    i === 1 ? <span key={i} className={slide.highlightColor}> {slide.highlight} </span> : part
-  )}
-</h2>
+          {slide.heading.split(slide.highlight).map((part: string, i: number) => 
+            i === 1 ? <span key={i} className={slide.highlightColor}> {slide.highlight} </span> : part
+          )}
+        </h2>
 
           <p className="md:text-2xl text-lg mt-4 md:max-w-4xl text-center">{slide.description}</p>
           <Link href="/contact" rel="noopener noreferrer">

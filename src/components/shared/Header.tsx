@@ -49,12 +49,12 @@ const Header: React.FC = () => {
 
 
   const navItems = [
-    { name: "Home", href: "/", /* icon: <FaHome /> */ },
-    { name: "About Us", href: "/about", /* icon: <FaInfoCircle /> */ },
+    { name: "Home", href: "/", icon: <FaHome /> },
+    { name: "About Us", href: "/about", icon: <FaInfoCircle /> },
     {
       name: "Services",
       href: "#",
-      /* icon: <FaDesktop /> */
+      icon: <FaDesktop />,
       dropdown: [
         {
           name: "Web Development",
@@ -184,7 +184,10 @@ const Header: React.FC = () => {
                           : ""
                           }`}
                       >
-                        {item.name}
+                        <span className="inline-flex items-center gap-2">
+                          {item.icon && <span className="mr-2">{item.icon}</span>}
+                          {item.name}
+                        </span>
                       </span>
                       {activeDropdown === item.name && (
                         <div className="fixed left-0 top-20 w-screen bg-white text-black shadow-lg z-20">
@@ -223,7 +226,9 @@ const Header: React.FC = () => {
                       className={`lg:px-3 px-1 py-2 md:text-sm lg:text-base rounded-md font-medium hover:bg-[#0891b2] hover:text-white text-black ${pathname === item.href ? "bg-[#0891b2] text-white" : ""
                         }`}
                     >
-                      {item.name}
+                      <span className="inline-flex items-center gap-2">
+                        {item.icon} {item.name}
+                      </span>
                     </Link>
                   )
                 )}
@@ -235,7 +240,7 @@ const Header: React.FC = () => {
                 <PhoneCall color="#5de0e6" />
                 <span className="text-black">
                   <a href="callto:++13213646803" className="hover:underline">
-                    +44 07886554875
+                    +44 7886554875
                   </a>
                 </span>
               </p>
@@ -247,7 +252,7 @@ const Header: React.FC = () => {
               <PhoneCall color="#5de0e6" size={15} />
               <span className="text-black">
                 <a href="tel:+13213646803" className="hover:underline">
-                  +44 07886554875
+                  +44 7886554875
                 </a>
               </span>
             </p>

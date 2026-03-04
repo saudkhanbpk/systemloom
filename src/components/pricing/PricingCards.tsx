@@ -87,7 +87,7 @@ const PricingCards = () => {
        <p className="text-base md:text-lg lg:text-xl text-gray-700 mt-2 md:max-w-5xl">With System Loom, you get more than just a service—you get a partner committed to your success. Our pricing reflects our dedication to delivering the best results while staying within your budget.Understanding the market and business requirements make you to do something great. This is where System Loom excels. We first understand your business goals and then deliver solution to tackle the challenges that come your way. We bring expertise and innovation to every project whether it is web development or app development.</p>
        </div>
 
-        <Image src={pricing1} alt="TechCreator: A partner focused on your success" width={300} height={200} loading="lazy"
+        <Image src={pricing1} alt="SystemLoom: A partner focused on your success" width={300} height={200} loading="lazy"
         className="md:h-[50vh] md:w-[25vw] sm:w-[55vw] w-full sm:h-[60vh] h-[50vh] mx-auto md:mx-0 lg:object-cover object-contain rounded-lg"
          />
       </div>

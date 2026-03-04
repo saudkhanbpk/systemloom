@@ -65,7 +65,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
           className="object-cover w-20 h-20"
         />
       </div>
-      <h3 className="font-bold text-xl mb-2 text-center text-white ">{name}</h3>
+      <h3 className="font-bold text-xl mb-2 text-center text-black ">{name}</h3>
       <div className="flex justify-center mb-3">
         {[...Array(5)].map((_, i) => (
           <Star
@@ -76,7 +76,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
           />
         ))}
       </div>
-        <p className="font-normal leading-6 text-base mb-2 text-center text-white">{`"${testimonial}"`}</p>
+        <p className="font-normal leading-6 text-base mb-2 text-center text-black">{`"${testimonial}"`}</p>
         </>
       {/* )} */}
     </motion.div>

@@ -60,6 +60,60 @@ export default function RootLayout({
           content="AVdrxyNjezX0QpeAA-BxrpT19BFeEwwfp5Tof-aLtsY"
         />
         
+        {/* Canonical URL */}
+        <link rel="canonical" href="https://systemloom.com" />
+
+        {/* Open Graph Meta Tags */}
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="SystemLoom - Web Development & IT Services" />
+        <meta property="og:description" content="Transform your business with cutting-edge web development, mobile apps, IT consulting, and digital solutions." />
+        <meta property="og:image" content="https://systemloom.com/assets/icons/mainlogo.png" />
+        <meta property="og:url" content="https://systemloom.com" />
+        <meta property="og:site_name" content="SystemLoom" />
+
+        {/* Twitter Card Meta Tags */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="SystemLoom - Web Development & IT Services" />
+        <meta name="twitter:description" content="Transform your business with cutting-edge web development, mobile apps, IT consulting, and digital solutions." />
+        <meta name="twitter:image" content="https://systemloom.com/assets/icons/mainlogo.png" />
+
+        {/* SEO Meta Tags */}
+        <meta name="description" content="Transform your business with cutting-edge web development, mobile apps, IT consulting, and digital solutions." />
+        <meta name="keywords" content="web development, mobile app development, IT consulting, digital marketing, software development" />
+        <meta name="author" content="SystemLoom" />
+
+        {/* Schema.org JSON-LD Structured Data */}
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "SystemLoom",
+            "url": "https://systemloom.com",
+            "logo": "https://systemloom.com/assets/icons/mainlogo.png",
+            "description": "Transform your business with cutting-edge web development, mobile apps, IT consulting, and digital solutions.",
+            "sameAs": [
+              "https://www.facebook.com/systemloom",
+              "https://www.twitter.com/systemloom",
+              "https://www.linkedin.com/company/systemloom",
+              "https://www.instagram.com/systemloom"
+            ],
+            "contact": {
+              "@type": "ContactPoint",
+              "contactType": "Customer Support",
+              "telephone": "+44 7886554875",
+              "email": "info@systemloom.com"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Your Street Address",
+              "addressLocality": "Your City",
+              "addressRegion": "Your State",
+              "postalCode": "Your Postal Code",
+              "addressCountry": "GB"
+            }
+          })}
+        </script>
+        
       </head>
       <body
        className={`antialiased ${pathname.startsWith("/blog/") ? "" : poppins.className}`}
