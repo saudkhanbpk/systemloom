@@ -71,14 +71,14 @@ const GraphicDesign = () => {
   const sections = [
     {
       image: graphic1,
-      alt: "TechCreator attracts audience to your products graphic designing",
+      alt: "Systemloom attracts audience to your products graphic designing",
       title: "Agency for Graphic Design Tailored to Your Brand",
       content:
         "At System Loom, we understand the importance of design diversity. Our expertise spans various graphic design styles, ensuring we can create the perfect visual identity for your business, whether it’s modern, minimalistic, or vibrant and bold.We work closely and understand the needs of your business and then translating them into audience-oriented designs. We deal in different categories such as digital assets, print materials or full brand overhauls. Our designs will always resonate with your target market.",
     },
     {
       image: graphic2,
-      alt: "TechCreator offers services in graphic designing for your brand",
+      alt: "Systemloom offers services in graphic designing for your brand",
       title: "Custom Designs for Every Need",
       content: 'We offer a wide range of services, including branding, infographics, and digital marketing assets. With our agency for graphic design, you’ll receive personalized solutions designed to stand out in today’s competitive market.Our team of experts make sure that every element in design reflect your unique identity of your brand. Along with attention-grabbing logos to engaging social media visuals we guarantee designs that not only look great but also driven results and elevate your brand’s online presence.'
     },
@@ -150,8 +150,8 @@ export default GraphicDesign;
 export const metadata = {
   title: "Agency for Graphic Design | Expert Graphic Design Companies",
   description:
-    "TechCreator is a top agency for graphic design offering diverse graphic design styles. Partner with one of the leading graphic design companies to elevate your brand.",
+    "Systemloom is a top agency for graphic design offering diverse graphic design styles. Partner with one of the leading graphic design companies to elevate your brand.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/affordable-graphic-design-services",
+    canonical: "https://www.systemloom.com/services/affordable-graphic-design-services",
   },
 };

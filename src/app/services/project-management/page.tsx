@@ -82,7 +82,7 @@ const projectManagement = () => {
     },
     {
       image: projectimage3,
-      alt: "Project Management Services by TechCreator",
+      alt: "Project Management Services by Systemloom",
       title: "Project Planning and Team Management Services",
       content: (
         <>
@@ -175,8 +175,8 @@ export default projectManagement;
 export const metadata = {
   title: " Project Management Services | Expert Project Management Consultants",
   description:
-    "TechCreator offers professional project management services with expert consultants. Streamline workflows, implement Agile methodologies, and achieve business success.",
+    "Systemloom offers professional project management services with expert consultants. Streamline workflows, implement Agile methodologies, and achieve business success.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/project-management",
+    canonical: "https://www.systemloom.com/services/project-management",
   },
 };

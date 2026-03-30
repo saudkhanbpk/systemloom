@@ -12,7 +12,7 @@ const page = () => {
   
   return (
     <>
-        <link rel="canonical" href="https://www.techcreator.co/login" />
+        <link rel="canonical" href="https://www.systemloom.com/login" />
     <>
     
       <Login/>

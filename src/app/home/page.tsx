@@ -23,10 +23,10 @@ const Home = () => {
 export default Home;
 
 export const metadata = {
-  title: "TechCreator - Custom Software Development & IT Solutions",
+  title: "Systemloom - Custom Software Development & IT Solutions",
   description:
-    "TechCreator specializes in custom software development, web and mobile app development, DevOps, graphic design, and project management. Elevate your business with cutting-edge technology solutions.",
+    "Systemloom specializes in custom software development, web and mobile app development, DevOps, graphic design, and project management. Elevate your business with cutting-edge technology solutions.",
   alternates: {
-    canonical: "https://www.techcreator.co/home",
+    canonical: "https://www.systemloom.com/home",
   },
 };

@@ -21,10 +21,10 @@ export default Career
 
 
 export const metadata = {
-  title: "Join Our Team | Exciting Career Opportunities at TechCreator",
+  title: "Join Our Team | Exciting Career Opportunities at Systemloom",
   description:
-    "Explore rewarding career opportunities at TechCreator. Join a dynamic team of innovators driving excellence in web development, app development, and digital marketing. Discover your next career move with us today",
+    "Explore rewarding career opportunities at Systemloom. Join a dynamic team of innovators driving excellence in web development, app development, and digital marketing. Discover your next career move with us today",
   alternates: {
-    canonical: "https://www.techcreator.co/career",
+    canonical: "https://www.systemloom.com/career",
   },
 };

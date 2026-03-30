@@ -1,9 +1,9 @@
 export const metadata = {
-  title: "TechCreator - A Software Company",
+  title: "SystemLoom - A Software Company",
   description:
-    "TechCreator is a software company offering expert services in web development, app development, DevOps, Graphic Designing, Project Management, and more.",
+    "SystemLoom is a software company offering expert services in web development, app development, DevOps, Graphic Designing, Project Management, and more.",
   alternates: {
-    canonical: "https://www.techcreator.co/about",
+    canonical: "https://www.systemloom.com/about",
   },
 };
 

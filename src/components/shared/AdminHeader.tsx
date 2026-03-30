@@ -111,7 +111,7 @@ const AdminHeader: React.FC = () => {
                   width={158}
                   height={10}
                 />
-                {/* <span className="text-[#FFFFFF] md:text-xl font-semibold">TechCreator</span> */}
+                {/* <span className="text-[#FFFFFF] md:text-xl font-semibold"> SystemLoom </span> */}
               </div>
             </Link>
           </div>

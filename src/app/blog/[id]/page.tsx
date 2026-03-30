@@ -18,7 +18,7 @@ interface BlogData {
 // Fetch blog data
 async function getBlogById(slug: string): Promise<BlogData> {
   try {
-    const response = await axios.get(`https://techcreator-backend.onrender.com/api/v1/blogs/get/${slug}`);
+    const response = await axios.get(`https://systemloom-backend.onrender.com/api/v1/blogs/get/${slug}`);
 
     if (response.data.blog) {
       return {
@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: blog.metaTitle || blog.title || "Blog Not Found", 
     description: blog.metaDescription || blog.description || "No description available.", 
     alternates: {
-      canonical: `https://www.techcreator.co/blog/${slug}`,
+      canonical: `https://www.systemloom.com/blog/${slug}`,
     },
   };
 }

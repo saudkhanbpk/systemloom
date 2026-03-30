@@ -36,10 +36,10 @@ export default Healthcare;
 
 
 export const metadata = {
-  title: "Custom HealthCare Software Development Services - TechCreator",
+  title: "Custom HealthCare Software Development Services - Systemloom",
   description:
-    "Custom software development for healthcare by TechCreator. With modern technologies like React, Angular, and Node.js, we develop innovative, secure, and scalable solutions.",
+    "Custom software development for healthcare by Systemloom. With modern technologies like React, Angular, and Node.js, we develop innovative, secure, and scalable solutions.",
   alternates: {
-    canonical: "https://www.techcreator.co/healthcare",
+    canonical: "https://www.systemloom.com/healthcare",
   },
 };

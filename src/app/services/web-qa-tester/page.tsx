@@ -150,8 +150,8 @@ export default QATesting;
 export const metadata = {
   title: "QA Testing Services | Comprehensive Quality Assurance Solutions",
   description:
-    "TechCreator offers professional QA testing services to ensure software quality. Enhance reliability with tailored quality assurance testing for seamless performance.",
+    "Systemloom offers professional QA testing services to ensure software quality. Enhance reliability with tailored quality assurance testing for seamless performance.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/web-qa-tester",
+    canonical: "https://www.systemloom.com/services/web-qa-tester",
   },
 };

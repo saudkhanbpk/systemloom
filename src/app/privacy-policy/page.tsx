@@ -16,9 +16,9 @@ const PrivacyPolicyPage = () => {
       {/* Privacy Policy Content Section */}
       <div className="max-w-[1450px] md:px-5 sm:px-3 px-1 py-4 my-4  mx-4 md:mx-auto">
         <p className="md:text-lg text-base text-gray-700 mb-6 leading-relaxed">
-        The website ("Site") for Techcreator LLC (“Techcreator”, “We”, “Our”, “Us” or “Company”) was created to provide software development services (the "Services"). <br/><br/>
-        The privacy of our Site visitors ("you," "your," or "user") is important to us, and in order to protect your personal information, we have implemented the following Privacy Policy with provisions that apply to the collection of data by Techcreator, its subsidiaries, and its affiliates. <br/><br/>
-        Our Privacy Policy discloses the type and nature of information we collect and how we use it, as well as the choices you can make about the way your information is collected and used. We also explain how any requests for personal or personally identifiable information will be used. By exploring and using Techcreator’ Site and/or Services, and by submitting information to Techcreator, you signify acceptance to the terms of our Privacy Policy.<br/><br/>
+        The website ("Site") for Systemloom LLC (“Systemloom”, “We”, “Our”, “Us” or “Company”) was created to provide software development services (the "Services"). <br/><br/>
+        The privacy of our Site visitors ("you," "your," or "user") is important to us, and in order to protect your personal information, we have implemented the following Privacy Policy with provisions that apply to the collection of data by Systemloom, its subsidiaries, and its affiliates. <br/><br/>
+        Our Privacy Policy discloses the type and nature of information we collect and how we use it, as well as the choices you can make about the way your information is collected and used. We also explain how any requests for personal or personally identifiable information will be used. By exploring and using Systemloom’s Site and/or Services, and by submitting information to Systemloom , you signify acceptance to the terms of our Privacy Policy.<br/><br/>
 
         </p>
 
@@ -31,7 +31,7 @@ const PrivacyPolicyPage = () => {
 
         <h3 className="text-2xl font-semibold text-purple-600 mb-4">‍Information We Collect</h3>
         <p className="md:text-lg text-base text-gray-700 mb-6 leading-relaxed">
-        We are required by law, regulation or securities reasons to ask for certain personal information in order to provide our Services to you. Techcreator makes commercially reasonable best efforts to maintain the confidentiality, integrity and security of our clients’ personal information. <br/><br/>
+        We are required by law, regulation or securities reasons to ask for certain personal information in order to provide our Services to you. Systemloom makes commercially reasonable best efforts to maintain the confidentiality, integrity and security of our clients’ personal information. <br/><br/>
         You may choose to provide additional information during subsequent visits to the Site, but keep in mind that some of this information will be required if you wish to partake in the Services.<br/><br/>
         When visiting our website, we also store every instance of access in a log file and therefore, the following Data are stored in this process:
         </p>
@@ -49,7 +49,7 @@ const PrivacyPolicyPage = () => {
 
   
         <p className="md:text-lg text-base text-gray-700 mb-6 leading-relaxed mt-5">
-        Keeping client information secure, and using it only as our Users want us to, are matters of principle for all of us at Techcreator. With this in mind, here is our commitment to each and every User: 
+        Keeping client information secure, and using it only as our Users want us to, are matters of principle for all of us at Systemloom . With this in mind, here is our commitment to each and every User: 
         </p>
 
         {/* <h3 className="text-2xl font-semibold text-purple-600 mb-4">Third-party Service Providers</h3>
@@ -64,14 +64,14 @@ const PrivacyPolicyPage = () => {
           <li>We will respond quickly to your request to correct inaccurate information.</li>
         </ul>
         <p className="md:text-lg text-base text-gray-700 mb-6 leading-relaxed mt-5">
-        Techcreator will also gather the names and email addresses of users who contact us through the Site with questions about our company or lending platform. We collect this information for the sole purpose of responding to such inquiries and do not store the contact information unless requested to do so, as in the case of job applicants who submit resumes.<br/><br/>
-        Any data including, but not limited to, your name, address, telephone number, e-mail address and biometric information submitted to Techcreator during identity verification process is handled securely by our third-party, specialist identity verification provider. Techcreator retains an ID and status of the process for our information and does NOT store, or use, any of the personally identifiable information (PII) submitted as part of that process.
+        Systemloom will also gather the names and email addresses of users who contact us through the Site with questions about our company or lending platform. We collect this information for the sole purpose of responding to such inquiries and do not store the contact information unless requested to do so, as in the case of job applicants who submit resumes.<br/><br/>
+        Any data including, but not limited to, your name, address, telephone number, e-mail address and biometric information submitted to Systemloom during identity verification process is handled securely by our third-party, specialist identity verification provider. Systemloom retains an ID and status of the process for our information and does NOT store, or use, any of the personally identifiable information (PII) submitted as part of that process.
         </p>
 
         <h3 className="text-2xl font-semibold text-purple-600 mb-4">How and Why We Gather Information</h3>
         <p className="md:text-lg text-base text-gray-700 mb-6 leading-relaxed">
         When you register for an account for the Services or at any later time, we collect certain personal information from you to open an account, transact business, communicate with you, verify your identity and fulfill legal and regulatory requirements. We call this your “Profile.” From time to time, we may request additional information (e.g., through surveys) to help us further assess your needs and preferences. <br/><br/>
-        If you choose to provide such information, during registration or otherwise, you are giving Techcreator the permission to use and store it consistent with this Privacy Policy. We may also obtain your personal information from your transactions with us or other Users through the Services, or from third parties such as credit reporting agencies. If we combine or associate information from other sources with personal information that you provide directly to us through or in connection with the Services, we will treat the combined information as personal information in accordance with this Privacy Policy. 
+        If you choose to provide such information, during registration or otherwise, you are giving Systemloom the permission to use and store it consistent with this Privacy Policy. We may also obtain your personal information from your transactions with us or other Users through the Services, or from third parties such as credit reporting agencies. If we combine or associate information from other sources with personal information that you provide directly to us through or in connection with the Services, we will treat the combined information as personal information in accordance with this Privacy Policy. 
         </p>
 
         <h3 className="text-2xl font-semibold text-purple-600 mb-4">Cookies</h3>
@@ -96,11 +96,11 @@ const PrivacyPolicyPage = () => {
 
         <div>
           <h2 className='text-2xl font-semibold text-purple-600 mb-4'>Notifications and Communications</h2>
-          <p className='md:text-lg text-base text-gray-700 mb-6 leading-relaxed'>Techcreator will send you email notifications from time to time. Some notifications are required elements of your transactions on our platform, such as confirmations of particular actions you have taken. These mandatory notices are sent typically to notify you of a change in status. For example, you will receive a notice when your account is confirmed. <br/><br/>
+          <p className='md:text-lg text-base text-gray-700 mb-6 leading-relaxed'>Systemloom will send you email notifications from time to time. Some notifications are required elements of your transactions on our platform, such as confirmations of particular actions you have taken. These mandatory notices are sent typically to notify you of a change in status. For example, you will receive a notice when your account is confirmed. <br/><br/>
           We also send out notices that are required for legal or security purposes. For example, certain notifications are sent for your own protection to ensure that another person cannot make a change to your account without your knowledge. In other cases, these notifications involve changes to various legal agreements or Site policies. Generally, you may not opt out of such service-related emails.<br/><br/>
-          When you register an account, you will receive emails that confirm specific actions you requested. These will include emails to which you must respond to complete your registration and notifications confirming your registration. When you register an account and opt-in to Techcreator’s SMS Communications program, you are consenting to receive text messages sent by an automatic telephone dialing system and acknowledge that data usage charges may apply by your cell phone company. You may receive text messages regarding system notifications, updates, and special offers and promotions, and can manage your opt-in status in your user profile.<br/><br/>
+          When you register an account, you will receive emails that confirm specific actions you requested. These will include emails to which you must respond to complete your registration and notifications confirming your registration. When you register an account and opt-in to Systemloom’s SMS Communications program, you are consenting to receive text messages sent by an automatic telephone dialing system and acknowledge that data usage charges may apply by your cell phone company. You may receive text messages regarding system notifications, updates, and special offers and promotions, and can manage your opt-in status in your user profile.<br/><br/>
           We may also send you responses to emails you send us, if appropriate. From time to time, we will also send user surveys, requests for user feedback regarding user experience and Site operations, or marketing offers from us or from us on behalf of our marketing partners. Completing these surveys, answering requests for feedback, or accepting any offer is strictly voluntary.<br/><br/>
-          Techcreator will never send you an email asking you for your login information. In general, you can protect yourself against phishing by never providing personal or login information via a link contained in an email; instead, go the website directly. You might also make it a habit to check the URL of a website to be sure that it begins with the correct domain.<br/><br/>
+          Systemloom will never send you an email asking you for your login information. In general, you can protect yourself against phishing by never providing personal or login information via a link contained in an email; instead, go the website directly. You might also make it a habit to check the URL of a website to be sure that it begins with the correct domain.<br/><br/>
           We will never share your personal information with third parties or affiliates under any circumstances. By opting in, you agree to receive communications from us via SMS and direct call, but your information will remain secure and confidential
           </p>
         </div>
@@ -127,7 +127,7 @@ const PrivacyPolicyPage = () => {
 
         <div>
           <h2 className='text-2xl font-semibold text-purple-600 mb-4'>Where You Can View and Correct Your Information</h2>
-          <p className='md:text-lg text-base text-gray-700 mb-6 leading-relaxed'>We urge you to review your information regularly to ensure that it is correct and complete. If you believe that any of your information is incorrect, or if you have any questions regarding this Privacy Policy, please contact us at contact@techcreator.co.
+          <p className='md:text-lg text-base text-gray-700 mb-6 leading-relaxed'>We urge you to review your information regularly to ensure that it is correct and complete. If you believe that any of your information is incorrect, or if you have any questions regarding this Privacy Policy, please contact us at contact@systemloom.com.
           </p>
         </div>
 
@@ -145,7 +145,7 @@ const PrivacyPolicyPage = () => {
 
         <div>
           <h2 className='text-2xl font-semibold text-purple-600 mb-4'>Children’s Privacy Policy</h2>
-          <p className='md:text-lg text-base text-gray-700 mb-6 leading-relaxed'>The Techcreator website is not intended for use by children, especially those under eighteen (18) years of age. No one under eighteen (18) years of age is allowed to use the website, provide any personal information or receive our email distributions. We do not knowingly solicit or collect Personally Identifiable Information from children under eighteen years of age. If you believe that a minor has disclosed Personally Identifiable Information to Techcreator, please report this to us at: contact@techcreator.co
+          <p className='md:text-lg text-base text-gray-700 mb-6 leading-relaxed'>The Systemloom website is not intended for use by children, especially those under eighteen (18) years of age. No one under eighteen (18) years of age is allowed to use the website, provide any personal information or receive our email distributions. We do not knowingly solicit or collect Personally Identifiable Information from children under eighteen years of age. If you believe that a minor has disclosed Personally Identifiable Information to Systemloom, please report this to us at: contact@systemloom.com
           </p>
         </div>
 
@@ -154,11 +154,11 @@ const PrivacyPolicyPage = () => {
           If you have any questions about this Privacy Policy or need assistance with your personal data, please contact us at:
         </p>
         <div className="md:text-lg text-base text-gray-700 mb-6 leading-relaxed">
-          <strong>Email:</strong> <a href="mailto:contact@techcreator.co" className="text-blue-600 hover:underline">contact@techcreator.co</a><br />
+          <strong>Email:</strong> <a href="mailto:contact@systemloom.com" className="text-blue-600 hover:underline">contact@systemloom.com</a><br />
           <strong>Phone:</strong> <a href="callto:+13213646803" className="hover:underline">
                       +1(321)364-6803
                     </a><br />
-          <strong>Address:</strong> TechCreator Software Company, 123 Tech Lane, Orlando, FL, USA
+          <strong>Address:</strong> Systemloom Software Company, 123 Tech Lane, Orlando, FL, USA
         </div>
       </div>
     </div>
@@ -171,10 +171,10 @@ export default PrivacyPolicyPage;
 
 
 export const metadata = {
-  title: "TechCreator Privacy Policy | Your Data, Protected",
+  title: "Systemloom Privacy Policy | Your Data, Protected",
   description:
-    "Learn how TechCreator collects, uses, and protects your data to ensure a safe and personalized experience. Explore our privacy practices, data security measures, and cookie usage.",
+    "Learn how Systemloom collects, uses, and protects your data to ensure a safe and personalized experience. Explore our privacy practices, data security measures, and cookie usage.",
   alternates: {
-    canonical: "https://www.techcreator.co/privacy-policy",
+    canonical: "https://www.systemloom.co/privacy-policy",
   },
 };

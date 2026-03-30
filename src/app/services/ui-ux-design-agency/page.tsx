@@ -70,14 +70,14 @@ const UIUXDesign = () => {
   const sections = [
     {
       image: uxdesignimage2,
-      alt: "Mobile UI/UX design from TechCreator comes with sleek, responsive, and intuitive interfaces for maximum engaging on-the-go experience",
+      alt: "Mobile UI/UX design from Systemloom comes with sleek, responsive, and intuitive interfaces for maximum engaging on-the-go experience",
       title: "Mobile UI/UX Design for On-the-Go Excellence",
       content:
         "In a mobile-first world, our expertise in mobile UI/UX design ensures your applications are optimized for smaller screens without compromising user experience. We design sleek, responsive, and intuitive interfaces that captivate users across all devices. Our focus on simplicity and accessibility ensures a seamless experience for users on the go. We create mobile interfaces that engage users and keep them coming back for more.",
     },
     {
       image: uxdesignimage3,
-      alt: "Comprehensive UI/UX solutions by TechCreator, solving user challenges and driving business results from ideation to implementation",
+      alt: "Comprehensive UI/UX solutions by Systemloom, solving user challenges and driving business results from ideation to implementation",
       title: "Your Choice for Multi-Device Reach",
       content: 'We provide comprehensive UI/UX design services, covering every step from ideation to implementation. Our goal is to deliver designs that not only look great but also solve real user challenges, driving results for your business.Designs are crafted with user behavior in mind, ensuring a seamless experience that leads to higher engagement. Tailored to your business goals, the result is a user-friendly interface that fuels growth and satisfaction.'
     },
@@ -151,8 +151,8 @@ export default UIUXDesign;
 export const metadata = {
   title: "UI/UX Design Service | Top UI/UX Design Agency for Mobile Solutions",
   description:
-    "Expert UI/UX design services at TechCreator. As a top UI/UX design agency, we specialize in mobile & Desktop UI/UX design and creating user-centric digital experiences.",
+    "Expert UI/UX design services at Systemloom. As a top UI/UX design agency, we specialize in mobile & Desktop UI/UX design and creating user-centric digital experiences.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/ui-ux-design-agency",
+    canonical: "https://www.systemloom.com/services/ui-ux-design-agency",
   },
 };

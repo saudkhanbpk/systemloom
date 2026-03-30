@@ -60,10 +60,10 @@ const MobileAppDevelopment = () => {
     {
       image: appImage3,
       alt: "Enterprise mobile app development company",
-      title: "Advantages of mobile app development with TechCreator",
+      title: "Advantages of mobile app development with Systemloom",
       content: (
         <>
-          Mobile app development with TechCreator combines skilled talent and smart solutions. Our apps are easy to use and meet real user needs. Our apps are built to <Link href="/services/digital-marketing-for-software-companies" className="text-purple-600">grow with your business</Link> , ensuring they stay relevant over time. <Link href="/services/ui-ux-design-agency" className="text-purple-600">Advanced design</Link>  and careful coding make sure your app works smoothly and efficiently for users.
+          Mobile app development with Systemloom combines skilled talent and smart solutions. Our apps are easy to use and meet real user needs. Our apps are built to <Link href="/services/digital-marketing-for-software-companies" className="text-purple-600">grow with your business</Link> , ensuring they stay relevant over time. <Link href="/services/ui-ux-design-agency" className="text-purple-600">Advanced design</Link>  and careful coding make sure your app works smoothly and efficiently for users.
         </>
       ),
     },
@@ -167,10 +167,10 @@ const MobileAppDevelopment = () => {
 export default MobileAppDevelopment;
 
 export const metadata = {
-  title: "Cross-Platform Mobile App Design and Development | TechCreator",
+  title: "Cross-Platform Mobile App Design and Development | Systemloom",
   description:
-    "Explore expert mobile app design and development services at TechCreator. Specializing in Flutter, cross-platform, healthcare, and enterprise app solutions tailored to meet your business needs.",
+    "Explore expert mobile app design and development services at Systemloom. Specializing in Flutter, cross-platform, healthcare, and enterprise app solutions tailored to meet your business needs.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/mobile-app-development-company",
+    canonical: "https://www.systemloom.com/services/mobile-app-development-company",
   },
 };

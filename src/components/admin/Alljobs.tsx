@@ -30,7 +30,7 @@ const JobCard: React.FC<JobCardProps> = ({
   title = "Urgent webapp and mobile app",
   location = "Tokyo",
   type = "Freelance",
-  company = "Techcreator",
+  company = "SystemLoom",
   timeAgo = new Date(),
 }) => {
   const timeAgoFormatted = typeof timeAgo === 'string' ? new Date(timeAgo) : timeAgo

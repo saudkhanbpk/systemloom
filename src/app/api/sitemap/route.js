@@ -3,7 +3,7 @@ import axios from "axios";
 const getAllPostTitles = async () => {
   try {
     const response = await axios.get(
-      "https://techcreator-backend.onrender.com/api/v1/blogs/all",
+      "https://systemloom-backend.onrender.com/api/v1/blogs/all",
       {}
     );
     return response.data.blogs.map((post) => ({
@@ -31,7 +31,7 @@ export async function GET(req, res) {
       .map(
         (post) => `
         <url>
-          <loc>https://www.techcreator.co/blog/${post.title}</loc>
+          <loc>https://www.systemloom.co/blog/${post.title}</loc>
           <lastmod>${post.lastmod}</lastmod>
         </url>
       `

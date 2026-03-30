@@ -27,10 +27,10 @@ export default Portfolio
 
 
 export const metadata = {
-  title: "Our Portfolio | Explore TechCreator’s Success Stories",
+  title: "Our Portfolio | Explore Systemloom’s Success Stories",
   description:
-    "Discover TechCreator’s portfolio showcasing web development, app creation, UI/UX design, and digital marketing projects. Explore our innovative and impactful solutions today.",
+    "Discover Systemloom’s portfolio showcasing web development, app creation, UI/UX design, and digital marketing projects. Explore our innovative and impactful solutions today.",
   alternates: {
-    canonical: "https://www.techcreator.co/portfolio",
+    canonical: "https://www.systemloom.com/portfolio",
   },
 };

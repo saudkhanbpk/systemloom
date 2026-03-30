@@ -34,6 +34,6 @@ export const metadata = {
   description:
     " Improve your sales and conversion rate with the best e-commerce mobile app development services. Get your buyer persona on one hand and boost sales on the other.",
   alternates: {
-    canonical: "https://www.techcreator.co/e-commerce",
+    canonical: "https://www.systemloom.com/e-commerce",
   },
 };

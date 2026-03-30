@@ -357,7 +357,7 @@ const Footer: React.FC = () => {
                   <AiOutlineMail size={20} className="text-white" />
                 </div>
                 <Link
-                  href="mailto:contact@techcreator.co"
+                  href="mailto:contact@systemloom.com"
                   className="hover:underline"
                 >
                   contact@systemloom.com

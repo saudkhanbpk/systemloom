@@ -25,9 +25,9 @@ export default Blog;
 
 
 export const metadata = {
-  title: "TechCreator Blog - Latest Trends in Technology",
-  description: "Explore insightful articles on the latest trends in technology, software development, and industry innovations at TechCreator Blog.",
+  title: "Systemloom Blog - Latest Trends in Technology",
+  description: "Explore insightful articles on the latest trends in technology, software development, and industry innovations at Systemloom Blog.",
   alternates: {
-    canonical: "https://www.techcreator.co/blog",
+    canonical: "https://www.systemloom.co/blog",
   },
 };
