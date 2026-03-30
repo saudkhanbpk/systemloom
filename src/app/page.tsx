@@ -20,7 +20,7 @@ export const metadata = {
   description:
     "With SystemLoom, you can get the marketing and development solutions you need to grow your company. Competitor's market, now at your fingertips.",
   alternates: {
-    canonical: "https://www.techcreator.co/",
+    canonical: "https://www.systemloom.com/",
   },
 };
 
@@ -80,8 +80,8 @@ export default function Page() {
             "@context": "https://schema.org",
             "@type": "Corporation",
             name: "SystemLoom",
-            alternateName: "Techcreator",
-            url: "https://www.techcreator.co/",
+            alternateName: "SystemLoom",
+            url: "https://www.systemloom.com/",
             logo: "https://media.licdn.com/dms/image/v2/C4D0BAQGDwMkGwI7z3w/company-logo_200_200/company-logo_200_200/0/1676023222184?e=2147483647&v=beta&t=AeynEpG8fBAhql0cEiTw6hJJFz8t-ypAxsbx5e4KoNw",
             contactPoint: {
               "@type": "ContactPoint",
@@ -94,7 +94,7 @@ export default function Page() {
             sameAs: [
               "https://www.facebook.com/",
               "https://www.linkedin.com/",
-              "https://www.techcreator.co/",
+              "https://www.systemloom.com/",
             ],
           }),
         }}

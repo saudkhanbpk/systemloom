@@ -51,7 +51,7 @@ const FaqSection: React.FC<FaqSectionProps> = ({ title, faqs }) => {
           <p className="text-sm mb-4">Hit the button & tell us. We will try to answer your query.</p>
           <button
   className="bg-cyan-900 hover:bg-black-500  text-white font-bold py-2 px-4 rounded-lg"
-  onClick={() => (window.location.href = "mailto:contact@techcreator.co")}
+  onClick={() => (window.location.href = "mailto:contact@systemloom.com")}
 >
   Shoot a Direct Mail
 </button>

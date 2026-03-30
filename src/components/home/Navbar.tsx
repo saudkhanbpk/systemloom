@@ -25,7 +25,7 @@ const Navbar = () => {
       <div className="flex items-center">
         <Image 
           src={tclogo} 
-          alt="Techcreator Logo" 
+          alt="Systemloom Logo" 
           width={150} 
           height={60} 
           className="md:w-[160px]  md:h-[65px] w-[120px] h-[45px] transition-all duration-300"

@@ -10,7 +10,7 @@ const Buttons = () => {
 
   // Open the strategy link in the same tab
   const handleStrategyClick = () => {
-    window.location.href = "https://calendly.com/contact-techcreator/30min";
+    window.location.href = "https://calendly.com/contact-systemloom/30min";
   };
 
   // Open the WhatsApp link in the same tab

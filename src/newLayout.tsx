@@ -10,7 +10,7 @@ import { usePathname } from "next/navigation";
 import { persistStore } from "redux-persist";
 import { PersistGate } from "redux-persist/integration/react";
 
-export const backend_url = "https://techcreator-backend.onrender.com";
+export const backend_url = "https://systemloom-backend.onrender.com";
 const persistor = persistStore(store);
 
 interface LayoutProps {

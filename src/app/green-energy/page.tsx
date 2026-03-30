@@ -14,7 +14,7 @@ const GreenEnergy = () => {
       title="Green Energy Software Solutions for Sustainable Future"
       description={
         <>
-         With a mission to help usher in the future of innovation in renewable energy, TechCreator Software Company also creates custom software solutions for sustainability and efficiency.
+         With a mission to help usher in the future of innovation in renewable energy, Systemloom Software Company also creates custom software solutions for sustainability and efficiency.
         </>
       }
       buttonText="Get Started Today"
@@ -29,10 +29,10 @@ const GreenEnergy = () => {
 export default GreenEnergy
 
 export const metadata = {
-  title: "Sustainable Software Solutions for Green Energy | Tech Creator",
+  title: "Sustainable Software Solutions for Green Energy | SystemLoom",
   description:
     "Efficient green gadgets and software solutions. Manage renewable energy operations, monitor, and analyze to reduce carbon footprints.",
   alternates: {
-    canonical: "https://www.techcreator.co/green-energy",
+    canonical: "https://www.systemloom.com/green-energy",
   },
 };

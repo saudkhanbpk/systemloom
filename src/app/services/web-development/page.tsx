@@ -156,9 +156,9 @@ const WebDevelopment = () => {
 export default WebDevelopment;
 
 export const metadata = {
-  title: "Progressive Web App Development Company | TechCreator",
-  description: "TechCreator provides full-fledged Progressive Web App development Services for your business online needs. Get a more attractive and customized solution here.",
+  title: "Progressive Web App Development Company | SystemLoom",
+  description: "SystemLoom provides full-fledged Progressive Web App development Services for your business online needs. Get a more attractive and customized solution here.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/web-development",
+    canonical: "https://www.systemloom.com/services/web-development",
   },
 };

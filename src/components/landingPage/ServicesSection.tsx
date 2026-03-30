@@ -59,7 +59,7 @@ const ServicesSection: React.FC = () => {
       id: 2,
       title: "Mobile App Development",
       des:
-        "Using an agile Mobile App Development methodology, TechCreator churns android app development and iOS app development for businesses of all scales."
+        "Using an agile Mobile App Development methodology, Systemloom churns android app development and iOS app development for businesses of all scales."
           .split(" ")
           .slice(0, 20)
           .join(" ") + "...",
@@ -107,7 +107,7 @@ const ServicesSection: React.FC = () => {
       id: 6,
       title: "Graphic Designing",
       des:
-        "TechCreator’s creatives hail from around the world and bring a comprehensive skill set, ensuring you are matched with the right creatives – quality control included."
+        "Systemloom’s creatives hail from around the world and bring a comprehensive skill set, ensuring you are matched with the right creatives – quality control included."
           .split(" ")
           .slice(0, 27)
           .join(" ") + "...",
@@ -131,7 +131,7 @@ const ServicesSection: React.FC = () => {
       id: 8,
       title: "SEO & Content Writing",
       des:
-        "We aim to create websites and rank them on Google with expert SEO Services. TechCreator builds platforms that meet search engine needs to scale your business into profitability."
+        "We aim to create websites and rank them on Google with expert SEO Services. Systemloom builds platforms that meet search engine needs to scale your business into profitability."
           .split(" ")
           .slice(0, 27)
           .join(" ") + "...",

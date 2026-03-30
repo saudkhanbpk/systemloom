@@ -57,7 +57,7 @@ const PlatformInfoClient: React.FC<PlatformInfoProps> = ({ platformData }) => {
           </div> 
 
             <div className="space-y-2">
-            <h4 className="text-xl font-semibold text-purple-600">Why Choose TechCreator?</h4>
+            <h4 className="text-xl font-semibold text-purple-600">Why Choose Systemloom?</h4>
             <ul className="space-y-2 text-gray-700 list-disc list-inside">
               <li> Lightning-fast development cycles</li>
               <li> AI-powered code optimization</li>
@@ -90,7 +90,7 @@ const PlatformInfoClient: React.FC<PlatformInfoProps> = ({ platformData }) => {
           <iframe
             className="w-full h-full rounded-xl"
             src={platformData.youtubeEmbedUrl}
-            title="TechCreator Introduction"
+            title="Systemloom Introduction"
             loading="lazy"
             onLoad={() => setIsVideoLoaded(true)}
             allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

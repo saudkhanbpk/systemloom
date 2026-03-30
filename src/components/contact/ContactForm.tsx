@@ -127,7 +127,7 @@ const ContactForm: React.FC = () => {
         <div className=" bg-blue-600 rounded-full p-1.5">
           <Mail size={28} className="text-white" />
         </div>
-        <Link href="mailto:contact@techcreator.co" className="hover:underline text-xl">
+        <Link href="mailto:contact@systemloom.com" className="hover:underline text-xl">
           contact@systemloom.com
         </Link>
       </div>

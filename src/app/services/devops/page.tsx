@@ -156,8 +156,8 @@ export default Devops;
 export const metadata = {
   title: "DevOps Consulting | Expert DevOps Automation & Business Solutions",
   description:
-    "Discover professional DevOps consulting services at TechCreator. Our expert DevOps consultants deliver tailored business DevOps solutions, automation, and process optimization.",
+    "Discover professional DevOps consulting services at Systemloom. Our expert DevOps consultants deliver tailored business DevOps solutions, automation, and process optimization.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/devops",
+    canonical: "https://www.systemloom.com/services/devops",
   },
 };

@@ -41,8 +41,8 @@ const Footer = () => {
             <div className="w-12 h-12 flex items-center justify-center rounded-full bg-purple-600 shadow-md shadow-purple-500">
               <AiOutlineMail size={24} className="text-white" />
             </div>
-            <Link href="mailto:contact@techcreator.co" className="hover:text-white transition text-lg">
-              contact@techcreator.co
+            <Link href="mailto:contact@systemloom.com" className="hover:text-white transition text-lg">
+              contact@systemloom.co
             </Link>
           </div>
 
@@ -72,7 +72,7 @@ const Footer = () => {
 
         {/* Copyright Section */}
         <p className="text-base border-t border-gray-700 pt-4 text-gray-400 text-center w-full">
-          © 2025 <span className="text-[#9A00FF] font-semibold">TechCreator</span>. All rights reserved.
+          © 2025 <span className="text-[#9A00FF] font-semibold">Systemloom</span>. All rights reserved.
         </p>
       </div>
     </footer>

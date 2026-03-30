@@ -152,8 +152,8 @@ export default SeoContentWriting;
 export const metadata = {
   title: "SEO Content Writing Services | Technical SEO Agency & Consulting",
   description:
-    "TechCreator offers expert SEO content writing services and SEO consulting services. Partner with a leading technical SEO agency to boost visibility with a tailored SEO content strategy.",
+    "Systemloom offers expert SEO content writing services and SEO consulting services. Partner with a leading technical SEO agency to boost visibility with a tailored SEO content strategy.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/seo-services-for-small-business",
+    canonical: "https://www.systemloom.co/services/seo-services-for-small-business",
   },
 };

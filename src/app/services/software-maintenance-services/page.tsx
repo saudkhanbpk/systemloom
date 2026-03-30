@@ -153,8 +153,8 @@ export default SoftwareMaintenance;
 export const metadata = {
   title: "Software Maintenance Services | Maintenance & Support Solutions",
   description:
-    "TechCreator offers expert software maintenance services, including construction equipment maintenance software and support. Ensure seamless performance with our maintenance solutions.",
+    "Systemloom offers expert software maintenance services, including construction equipment maintenance software and support. Ensure seamless performance with our maintenance solutions.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/software-maintenance-services",
+    canonical: "https://www.systemloom.co/services/software-maintenance-services",
   },
 };

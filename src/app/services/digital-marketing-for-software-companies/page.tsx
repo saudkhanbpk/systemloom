@@ -100,7 +100,7 @@ const DigitalMarketing = () => {
         title="Digital Marketing Services"
         description={
           <>
-           At TechCreator, we combine creativity and strategy to offer tailored digital marketing services that meet your unique business goals. From effective branding to result-driven campaigns, our team’s expertise ensures your online success.
+           At Systemloom, we combine creativity and strategy to offer tailored digital marketing services that meet your unique business goals. From effective branding to result-driven campaigns, our team’s expertise ensures your online success.
           </>
         }
         image={digitalMarketingHeroImage}
@@ -151,8 +151,8 @@ export default DigitalMarketing;
 export const metadata = {
   title: "Digital Marketing Experts | Social Media Marketing & PPC Services",
   description:
-    "TechCreator offers expert digital marketing services, including social media marketing, branding, and PPC campaigns. Experience personalized solutions for measurable results.",
+    "Systemloom offers expert digital marketing services, including social media marketing, branding, and PPC campaigns. Experience personalized solutions for measurable results.",
   alternates: {
-    canonical: "https://www.techcreator.co/services/digital-marketing-for-software-companies",
+    canonical: "https://www.systemloom.com/services/digital-marketing-for-software-companies",
   },
 };

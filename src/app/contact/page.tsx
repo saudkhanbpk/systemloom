@@ -13,10 +13,10 @@ export default page
 
 
 export const metadata = {
-  title: "Contact Us | Get in Touch with TechCreator",
+  title: "Contact Us | Get in Touch with Systemloom",
   description:
-    "Have questions or need support? Contact TechCreator today for inquiries about our services, collaborations, or career opportunities. We're here to help you achieve your goals!",
+    "Have questions or need support? Contact Systemloom today for inquiries about our services, collaborations, or career opportunities. We're here to help you achieve your goals!",
   alternates: {
-    canonical: "https://www.techcreator.co/contact",
+    canonical: "https://www.systemloom.com/contact",
   },
 };
